@@ -1,0 +1,213 @@
+/* -------- PAGE -------- */
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+}
+
+h1 {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: white;
+  margin-bottom: 25px;
+  font-size: 32px;
+}
+
+/* -------- FORM (UPGRADED) -------- */
+#taskForm {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+}
+
+/* Inputs */
+#taskForm input,
+#taskForm select {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: 0.2s;
+}
+
+/* Focus effect */
+#taskForm input:focus,
+#taskForm select:focus {
+  transform: scale(1.02);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Button */
+#taskForm button {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.2s;
+  white-space: nowrap;
+}
+
+/* Button hover */
+#taskForm button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+/* -------- BOARD -------- */
+.board {
+  display: flex;
+  gap: 20px;
+}
+
+.column {
+  width: 30%;
+  padding: 15px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  color: white;
+  min-height: 350px;
+}
+
+.column h2 {
+  margin-bottom: 10px;
+}
+.column.drag-over {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+/* -------- CARD -------- */
+.card {
+  background: white;
+  padding: 14px;
+  margin: 12px 0;
+  border-radius: 12px;
+  border-left: 6px solid gray;
+  cursor: grab;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  font-size: 15px;
+  line-height: 1.5;
+  transition: 0.25s;
+}
+
+.card:hover {
+ transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.card:active {
+  cursor: grabbing;
+}
+/* Card text contrast */
+.card-text h4 {
+  color: #7732d9;
+  margin: 4px 0;
+}
+
+.card-text p {
+  color: #9662e8;
+   margin: 4px 0;
+}
+
+.card-text small {
+  color: #531ab5;
+}
+
+/* -------- PRIORITY COLORS -------- */
+.card.low {
+  border-left-color: rgb(68, 233, 68);
+  background: #ecfdf5;
+}
+
+.card.medium {
+  border-left-color: #5acae6;
+  background: #fff7ed;
+}
+
+.card.high {
+  border-left-color: rgb(239, 81, 81);
+  background: #fef2f2;
+}
+
+/* -------- CARD LAYOUT -------- */
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.card-text {
+  max-width: 70%;
+  padding-top: 2px;
+}
+
+.card-text h4 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.card-text p {
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+.card-text small {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 12px;
+  background: #eee;
+  font-size: 11px;
+}
+
+/* -------- BUTTONS -------- */
+.card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.card-actions button {
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+  
+}
+
+/* Edit */
+.edit-btn {
+  background: #3b82f6;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: #2563eb;
+  
+}
+
+/* Delete */
+.delete-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+  transform: scale(1.05);
+}
